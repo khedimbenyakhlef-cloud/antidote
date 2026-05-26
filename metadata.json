@@ -1,0 +1,6 @@
+{
+  "name": "Microscope IA",
+  "description": "Un microscope virtuel intelligent multi-domaines fondé par KHEDIM BENYAKHLEF dit BnyJoe, générant des analyses scientifiques approfondies, des visuels microscopiques animés et des fiches d'examen microbiologiques en plusieurs langues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
